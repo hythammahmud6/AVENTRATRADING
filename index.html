@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aventra General Trading LLC — Building Materials Trading, Abu Dhabi</title>
+<meta name="description" content="Aventra General Trading LLC — building materials trading in Abu Dhabi, UAE: cement, blocks, steel, timber, tools, paints, electrical, ELV and plumbing supplies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#242424;
+    --navy-mid:#333333;
+    --paper:#EDEAE2;
+    --ink:#1A1D1F;
+    --brass:#C08A3E;
+    --rust:#A63D2C;
+    --line: rgba(237,234,226,0.18);
+    --line-dark: rgba(26,29,31,0.14);
+    --font-display: 'Big Shoulders Display', sans-serif;
+    --font-body: 'IBM Plex Sans', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--font-body);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
+  @media (max-width:640px){ .wrap{padding:0 20px;} }
+
+  h1,h2,h3{font-family:var(--font-display); font-weight:800; letter-spacing:0.01em; text-transform:uppercase; line-height:0.98;}
+
+  /* ---------- Focus states ---------- */
+  a:focus-visible, button:focus-visible{outline:3px solid var(--brass); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--navy-deep); color:var(--paper);
+    border-bottom:1px solid var(--line);
+    font-family:var(--font-mono); font-size:12px; letter-spacing:0.06em;
+  }
+  .topbar .wrap{display:flex; justify-content:space-between; align-items:center; padding-top:8px; padding-bottom:8px; gap:12px; flex-wrap:wrap;}
+  .topbar .seg{opacity:0.85;}
+  .topbar .seg strong{color:var(--brass); font-weight:600;}
+
+  /* ---------- Header / Nav ---------- */
+  header.site{
+    background:var(--navy-deep); color:var(--paper);
+    position:sticky; top:0; z-index:50;
+  }
+  nav.wrap{display:flex; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px;}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .brand-mark{width:40px; height:40px; flex-shrink:0;}
+  .brand-name{font-family:var(--font-display); font-weight:800; font-size:20px; letter-spacing:0.02em; text-transform:uppercase;}
+  .brand-name span{display:block; font-family:var(--font-mono); font-weight:400; font-size:10px; letter-spacing:0.14em; color:var(--brass); text-transform:uppercase; margin-top:2px;}
+  .nav-links{display:flex; gap:32px; list-style:none; font-family:var(--font-mono); font-size:13px; letter-spacing:0.04em; text-transform:uppercase;}
+  .nav-links a{text-decoration:none; opacity:0.85; position:relative; padding-bottom:4px;}
+  .nav-links a:hover{opacity:1;}
+  .nav-links a::after{content:""; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--brass); transition:width 0.25s;}
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{font-family:var(--font-mono); font-size:12px; letter-spacing:0.05em; text-transform:uppercase; background:var(--brass); color:var(--navy-deep); padding:10px 18px; text-decoration:none; font-weight:600;}
+  .nav-toggle{display:none; background:none; border:1px solid var(--line); color:var(--paper); font-size:22px; width:44px; height:40px; cursor:pointer;}
+  @media (max-width:860px){
+    .nav-links{position:absolute; top:100%; left:0; right:0; background:var(--navy-deep); flex-direction:column; gap:0; border-top:1px solid var(--line); max-height:0; overflow:hidden; transition:max-height 0.3s ease;}
+    .nav-links.open{max-height:400px;}
+    .nav-links li{border-bottom:1px solid var(--line);}
+    .nav-links a{display:block; padding:16px 28px;}
+    .nav-cta{display:none;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--navy-deep); color:var(--paper); position:relative; overflow:hidden; padding-top:60px; padding-bottom:0;}
+  .hero-grid{display:grid; grid-template-columns:1.15fr 0.85fr; gap:48px; align-items:end; padding-bottom:64px;}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:32px;} }
+  .eyebrow{font-family:var(--font-mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--brass); margin-bottom:22px; display:flex; align-items:center; gap:10px;}
+  .eyebrow::before{content:""; width:26px; height:1px; background:var(--brass);}
+  .hero h1{font-size:clamp(48px, 8vw, 96px); font-weight:900;}
+  .hero h1 .accent{color:var(--brass);}
+  .hero-sub{font-family:var(--font-body); font-size:17px; max-width:46ch; color:rgba(237,234,226,0.82); margin-top:24px;}
+  .hero-actions{display:flex; gap:16px; margin-top:36px; flex-wrap:wrap;}
+  .btn{
+    font-family:var(--font-mono); font-size:13px; letter-spacing:0.05em; text-transform:uppercase; text-decoration:none;
+    padding:14px 26px; display:inline-block; font-weight:600; border:1px solid transparent;
+  }
+  .btn-primary{background:var(--brass); color:var(--navy-deep);}
+  .btn-primary:hover{background:#d49c50;}
+  .btn-ghost{border-color:var(--line); color:var(--paper);}
+  .btn-ghost:hover{border-color:var(--brass); color:var(--brass);}
+
+  .manifest-card{
+    border:1px solid var(--line); padding:26px 24px; font-family:var(--font-mono); font-size:13px;
+    background:rgba(237,234,226,0.03);
+  }
+  .manifest-card .mc-title{font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--brass); margin-bottom:16px; padding-bottom:12px; border-bottom:1px dashed var(--line);}
+  .manifest-row{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px dashed var(--line); gap:12px;}
+  .manifest-row:last-child{border-bottom:none;}
+  .manifest-row .lot{color:rgba(237,234,226,0.55);}
+
+  /* ---------- Ticker (signature element) ---------- */
+  .ticker{
+    background:var(--brass); color:var(--navy-deep); overflow:hidden; white-space:nowrap;
+    border-top:1px solid var(--navy-deep); border-bottom:1px solid var(--navy-deep);
+  }
+  .ticker-track{display:inline-flex; animation:scroll-left 38s linear infinite;}
+  .ticker-track span{
+    font-family:var(--font-mono); font-size:13px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase;
+    padding:12px 0; display:inline-flex; align-items:center;
+  }
+  .ticker-track span::after{content:"◆"; margin:0 22px; font-size:10px; opacity:0.6;}
+  @keyframes scroll-left{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+
+  /* ---------- Section basics ---------- */
+  section{padding:96px 0;}
+  @media (max-width:640px){ section{padding:64px 0;} }
+  .section-head{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:52px; flex-wrap:wrap; border-bottom:1px solid var(--line-dark); padding-bottom:24px;}
+  .section-head h2{font-size:clamp(32px,5vw,52px);}
+  .section-num{font-family:var(--font-mono); font-size:13px; color:var(--rust); letter-spacing:0.08em;}
+  .section-desc{max-width:56ch; color:#4A4E52; font-size:15.5px;}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid; grid-template-columns:0.9fr 1.1fr; gap:64px;}
+  @media (max-width:860px){ .about-grid{grid-template-columns:1fr;} }
+  .about-lead{font-size:22px; font-weight:500; line-height:1.5;}
+  .stamp{
+    width:128px; height:128px; border:2px solid var(--rust); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    transform:rotate(-9deg); color:var(--rust); font-family:var(--font-mono);
+    font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; padding:10px;
+    flex-shrink:0;
+  }
+  .about-founder{display:flex; gap:24px; align-items:center; margin-top:32px;}
+  .stat-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line-dark); border:1px solid var(--line-dark); margin-top:8px;}
+  .stat-cell{background:var(--paper); padding:26px 22px;}
+  .stat-cell .num{font-family:var(--font-display); font-size:40px; font-weight:800; color:var(--rust);}
+  .stat-cell .label{font-family:var(--font-mono); font-size:11.5px; text-transform:uppercase; letter-spacing:0.06em; color:#4A4E52; margin-top:6px;}
+
+  /* ---------- Categories (manifest list) ---------- */
+  .cat-list{border-top:1px solid var(--line-dark);}
+  .cat-row{
+    display:grid; grid-template-columns:70px 1fr 1fr auto; align-items:center; gap:24px;
+    padding:26px 0; border-bottom:1px solid var(--line-dark);
+  }
+  @media (max-width:760px){ .cat-row{grid-template-columns:50px 1fr; row-gap:6px;} .cat-row .cat-desc, .cat-row .cat-arrow{grid-column:2 / 3;} }
+  .cat-code{font-family:var(--font-mono); color:var(--rust); font-size:13px; letter-spacing:0.04em;}
+  .cat-name{font-family:var(--font-display); font-size:24px; font-weight:700; text-transform:uppercase;}
+  .cat-desc{color:#4A4E52; font-size:14.5px;}
+  .cat-arrow{font-family:var(--font-mono); font-size:20px; color:var(--brass); justify-self:end;}
+  .cat-row:hover{background:rgba(160,61,44,0.04);}
+
+  /* ---------- Network / dark band ---------- */
+  .network{background:var(--navy-mid); color:var(--paper);}
+  .network .section-head{border-color:var(--line);}
+  .network .section-desc{color:rgba(237,234,226,0.72);}
+  .port-list{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:8px;}
+  .port{background:var(--navy-mid); padding:24px 22px;}
+  .port .code{font-family:var(--font-mono); color:var(--brass); font-size:12px; letter-spacing:0.1em;}
+  .port .city{font-family:var(--font-display); font-size:22px; font-weight:700; text-transform:uppercase; margin-top:6px;}
+  .port .role{font-family:var(--font-mono); font-size:12px; color:rgba(237,234,226,0.6); margin-top:6px;}
+
+  /* ---------- Why us ---------- */
+  .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line-dark); border:1px solid var(--line-dark); margin-top:8px;}
+  @media (max-width:760px){ .why-grid{grid-template-columns:1fr;} }
+  .why-cell{background:var(--paper); padding:34px 28px;}
+  .why-cell .badge{
+    display:inline-block; font-family:var(--font-mono); font-size:11px; letter-spacing:0.1em; text-transform:uppercase;
+    border:1px solid var(--rust); color:var(--rust); padding:4px 10px; margin-bottom:16px; transform:rotate(-2deg);
+  }
+  .why-cell h3{font-size:21px; font-weight:700; margin-bottom:10px; text-transform:none; letter-spacing:0;}
+  .why-cell p{color:#4A4E52; font-size:14.5px;}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--navy-deep); color:var(--paper);}
+  .contact .section-head{border-color:var(--line);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px;}
+  @media (max-width:860px){ .contact-grid{grid-template-columns:1fr; gap:40px;} }
+  .contact-line{display:flex; justify-content:space-between; padding:16px 0; border-bottom:1px dashed var(--line); font-family:var(--font-mono); font-size:14px;}
+  .contact-line .k{color:rgba(237,234,226,0.5); text-transform:uppercase; letter-spacing:0.06em; font-size:11.5px;}
+  .contact-line a{text-decoration:none; color:var(--brass);}
+  form{display:flex; flex-direction:column; gap:16px;}
+  .field label{display:block; font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--brass); margin-bottom:8px;}
+  .field input, .field select, .field textarea{
+    width:100%; background:transparent; border:1px solid var(--line); color:var(--paper);
+    padding:12px 14px; font-family:var(--font-body); font-size:14px;
+  }
+  .field select option{background:var(--navy-deep); color:var(--paper);}
+  .field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--brass);}
+  .field textarea{resize:vertical; min-height:96px;}
+  .submit-row{display:flex; align-items:center; gap:16px; margin-top:4px;}
+  .form-note{font-family:var(--font-mono); font-size:12px; color:rgba(237,234,226,0.5);}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-deep); color:rgba(237,234,226,0.55); border-top:1px solid var(--line); padding:28px 0;}
+  footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.03em;}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity 0.6s ease, transform 0.6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- Floating WhatsApp button ---------- */
+  .wa-float{
+    position:fixed; bottom:24px; right:24px; z-index:60;
+    width:56px; height:56px; border-radius:50%;
+    background:var(--brass); color:var(--navy-deep);
+    display:flex; align-items:center; justify-content:center;
+    text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,0.35);
+    transition:transform 0.2s ease;
+  }
+  .wa-float:hover{transform:scale(1.07);}
+  .wa-float svg{width:28px; height:28px;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="seg">HEAD OFFICE: <strong>KHALIFA CITY, ABU DHABI</strong> · UAE</div>
+    <div class="seg">EST. <strong>2026</strong> · TRADE LICENSE NO. 6598551</div>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" stroke="#C08A3E" stroke-width="1.5"/>
+        <path d="M8 27L20 9L32 27" stroke="#EDEAE2" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="20" cy="20" r="2.5" fill="#C08A3E"/>
+      </svg>
+      <span class="brand-name">Aventra<span>General Trading LLC</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Company</a></li>
+      <li><a href="#categories">Trade Lines</a></li>
+      <li><a href="#network">Network</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Request Quote</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Building Materials Trading</div>
+        <h1>Everything the<br>site <span class="accent">actually</span><br>needs.</h1>
+        <p class="hero-sub">Aventra General Trading supplies contractors and developers across Abu Dhabi with construction materials, tools and MEP supplies — from cement and steel to electrical, network and plumbing fittings.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request a Quote</a>
+          <a class="btn btn-ghost" href="https://wa.me/971503348104?text=Hello%2C%20I%27d%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="manifest-card">
+        <div class="mc-title">Company Record</div>
+        <div class="manifest-row"><span class="lot">Trade License</span><span>6598551</span></div>
+        <div class="manifest-row"><span class="lot">Established</span><span>2026</span></div>
+        <div class="manifest-row"><span class="lot">Country</span><span>United Arab Emirates</span></div>
+        <div class="manifest-row"><span class="lot">Location</span><span>Khalifa City, Abu Dhabi</span></div>
+        <div class="manifest-row"><span class="lot">General Manager</span><span>Mohamed Fathy</span></div>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Cement</span><span>Blocks &amp; Interlock</span><span>Wood</span><span>Steel</span><span>Tools</span><span>Paints</span><span>Decoration Materials</span><span>Electrical Supplies</span><span>Network &amp; ELV</span><span>Plumbing Supplies</span>
+        <span>Cement</span><span>Blocks &amp; Interlock</span><span>Wood</span><span>Steel</span><span>Tools</span><span>Paints</span><span>Decoration Materials</span><span>Electrical Supplies</span><span>Network &amp; ELV</span><span>Plumbing Supplies</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">01 — Company</div>
+          <h2>Newly licensed.<br>Built to supply.</h2>
+        </div>
+        <p class="section-desc">Aventra General Trading LLC is based in Khalifa City, Abu Dhabi, supplying contractors, developers and retailers across the building materials and MEP supply chain.</p>
+      </div>
+      <div class="about-grid reveal">
+        <div>
+          <p class="about-lead">One scope, done properly: building materials sourced and stocked so contractors get what they need, on schedule, without chasing ten different suppliers.</p>
+          <div class="about-founder">
+            <div class="stamp">Trade<br>License<br>6598551<br>UAE</div>
+            <div>
+              <div style="font-family:var(--font-display); font-weight:700; font-size:18px; text-transform:uppercase;">General Manager</div>
+              <div style="font-family:var(--font-mono); font-size:12.5px; color:#4A4E52; margin-top:4px;">Mr. Mohamed Fathy</div>
+            </div>
+          </div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-cell"><div class="num">2026</div><div class="label">Established</div></div>
+          <div class="stat-cell"><div class="num">10</div><div class="label">Product Lines</div></div>
+          <div class="stat-cell"><div class="num">1</div><div class="label">Country — UAE</div></div>
+          <div class="stat-cell"><div class="num">1</div><div class="label">Abu Dhabi Location</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">02 — Product Lines</div>
+          <h2>What we supply.</h2>
+        </div>
+        <p class="section-desc">Ten product lines covering structural, finishing, and MEP supplies. Specifications, brands and pricing available on request.</p>
+      </div>
+      <div class="cat-list reveal">
+        <div class="cat-row">
+          <div class="cat-code">MAT-01</div>
+          <div class="cat-name">Cement</div>
+          <div class="cat-desc">Bagged and bulk cement for structural and finishing works.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-02</div>
+          <div class="cat-name">Blocks &amp; Interlock</div>
+          <div class="cat-desc">Concrete blocks and interlock paving units for construction and landscaping.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-03</div>
+          <div class="cat-name">Wood</div>
+          <div class="cat-desc">Timber and wood products for structural, formwork and finishing use.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-04</div>
+          <div class="cat-name">Steel</div>
+          <div class="cat-desc">Steel products for structural and reinforcement applications.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-05</div>
+          <div class="cat-name">Tools</div>
+          <div class="cat-desc">Hand and site tools for contractors and works crews.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-06</div>
+          <div class="cat-name">Paints Material</div>
+          <div class="cat-desc">Paints and coatings for interior and exterior applications.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-07</div>
+          <div class="cat-name">Decoration Materials</div>
+          <div class="cat-desc">Finishing and decorative materials for interior fit-out.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-08</div>
+          <div class="cat-name">Electrical Tools &amp; Supplies</div>
+          <div class="cat-desc">Electrical fittings, cabling and installation supplies.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-09</div>
+          <div class="cat-name">Network &amp; ELV Supplies</div>
+          <div class="cat-desc">Structured cabling and extra-low-voltage system components.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-row">
+          <div class="cat-code">MAT-10</div>
+          <div class="cat-name">Plumbing Supplies</div>
+          <div class="cat-desc">Piping, fittings and plumbing supplies for MEP installation.</div>
+          <div class="cat-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="network" class="network">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">03 — Location</div>
+          <h2>Where to find us.</h2>
+        </div>
+        <p class="section-desc">Based in Khalifa City, Abu Dhabi — serving contractors and buyers across the emirate.</p>
+      </div>
+      <div class="port-list reveal">
+        <div class="port"><div class="code">HQ</div><div class="city">Khalifa City, Abu Dhabi</div><div class="role">Plot 29, South East 34</div></div>
+        <div class="port"><div class="code">TL</div><div class="city">License No. 6598551</div><div class="role">Abu Dhabi, UAE</div></div>
+        <div class="port"><div class="code">GM</div><div class="city">Mohamed Fathy</div><div class="role">General Manager</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">04 — Why Us</div>
+          <h2>Built for buyers<br>who can't afford delays.</h2>
+        </div>
+        <p class="section-desc">Three commitments that shape every shipment we handle.</p>
+      </div>
+      <div class="why-grid reveal">
+        <div class="why-cell">
+          <span class="badge">Compliance</span>
+          <h3>Full documentation, every time</h3>
+          <p>Certificates of origin, customs declarations and quality inspection reports prepared before goods leave port.</p>
+        </div>
+        <div class="why-cell">
+          <span class="badge">Flexibility</span>
+          <h3>Small and bulk orders</h3>
+          <p>From container-load to pallet-level orders, our warehousing lets us serve first-time buyers and long-term contracts alike.</p>
+        </div>
+        <div class="why-cell">
+          <span class="badge">Transparency</span>
+          <h3>Fixed lead times, no surprises</h3>
+          <p>Every quote includes a committed delivery window, tracked from port of loading to final delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">05 — Contact</div>
+          <h2>Request a quote.</h2>
+        </div>
+        <p class="section-desc">Tell us what you need and expected volume — our sourcing team replies within one business day.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div>
+          <div class="contact-line"><span class="k">Address</span><span>Plot 29, South East 34, Khalifa City, Abu Dhabi</span></div>
+          <div class="contact-line"><span class="k">Phone</span><a href="tel:+971503348104">+971 50 334 8104</a></div>
+          <div class="contact-line"><span class="k">Email</span><a href="mailto:aventratrading1@gmail.com">aventratrading1@gmail.com</a></div>
+          <div class="contact-line"><span class="k">WhatsApp</span><a href="https://wa.me/971503348104?text=Hello%2C%20I%27d%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Chat to request a quote →</a></div>
+          <div class="contact-line"><span class="k">Trade License</span><span>6598551 — Abu Dhabi, UAE</span></div>
+          <div class="contact-line"><span class="k">Hours</span><span>Sun–Thu, 08:30–17:30 GST</span></div>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('This is a demo form — connect it to a form service (e.g. Formspree) or your email to go live.');">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" type="text">
+          </div>
+          <div class="field">
+            <label for="category">Product needed</label>
+            <select id="category">
+              <option>Cement</option>
+              <option>Blocks &amp; Interlock</option>
+              <option>Wood</option>
+              <option>Steel</option>
+              <option>Tools</option>
+              <option>Paints Material</option>
+              <option>Decoration Materials</option>
+              <option>Electrical Tools &amp; Supplies</option>
+              <option>Network &amp; ELV Supplies</option>
+              <option>Plumbing Supplies</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Requirements</label>
+            <textarea id="message" required placeholder="Product, quantity, delivery location..."></textarea>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Send Request</button>
+            <span class="form-note">Demo form — see setup notes</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Aventra General Trading LLC. All rights reserved.</div>
+    <div>Abu Dhabi, United Arab Emirates</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+</script>
+<a class="wa-float" href="https://wa.me/971503348104?text=Hello%2C%20I%27d%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M16.02 3C9.4 3 4 8.37 4 15c0 2.34.65 4.53 1.79 6.4L4 29l7.79-1.75A11.9 11.9 0 0 0 16.02 27C22.63 27 28 21.63 28 15S22.63 3 16.02 3zm0 21.7c-1.94 0-3.75-.53-5.3-1.46l-.38-.22-4.62 1.04 1-4.5-.25-.4A9.6 9.6 0 0 1 5.3 15c0-5.9 4.8-10.7 10.72-10.7S26.74 9.1 26.74 15 21.94 24.7 16.02 24.7zm5.85-7.98c-.32-.16-1.9-.93-2.2-1.04-.3-.11-.51-.16-.73.16-.21.32-.84 1.04-1.03 1.25-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.6-.95-.85-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.73-1.77-1-2.42-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.46 5.48 4.85.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37z"/>
+  </svg>
+</a>
+</body>
+</html>
